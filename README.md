@@ -1,10 +1,16 @@
 # Heart Attack Detection
 
+[English](README.en.md)
+
 Classificação de ataques cardíacos com SVM a partir de dados clínicos de pacientes. Trabalho apresentado no UMC Summit (4ª edição), da Universidade de Mogi das Cruzes.
 
 ![Pôster do projeto](poster/poster_preview.jpg)
 
 O pôster completo, em tamanho 80 x 100 cm, está na pasta `poster/`.
+
+## Como avaliar
+
+Comece pelo [pôster do UMC Summit](poster/poster_preview.jpg). Compare o SVM inicial com o modelo ajustado no notebook e confira a separação entre treino e teste. O estudo é acadêmico.
 
 ## O que a gente fez
 
